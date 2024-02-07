@@ -1,4 +1,4 @@
-# Welcome to the OpenAsphalt wiki!
+Welcome to the OpenAsphalt wiki!
 
 ## Introduction
 
