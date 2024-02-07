@@ -1,6 +1,6 @@
 Welcome to the OpenAsphalt wiki!
 
-[Introduction](../Introduction)
+[Introduction](wiki/Introduction)
 
 [Project Relevance]()
 
