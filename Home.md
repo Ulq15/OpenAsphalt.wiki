@@ -29,4 +29,8 @@ Terms and Conditions / User Agreement Page to cover legalities
 
 # Technology Stack
 
-To Be Done
+Framework 			Flutter
+Language			Dart 
+Database 			Cloud FireStore
+UI Design			Figma
+Project Management 	        Jira
