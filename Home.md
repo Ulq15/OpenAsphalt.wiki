@@ -14,13 +14,21 @@ OpenAsphalt simply digitizes and streamlines this process. In essence, OpenAspha
 
 The deliverables of this project by end of the semester are:
 A fully functional MVP web application.
+
 Implementing google maps API for map view and address autocomplete as well as pinpoint markers for listings
+
 Support page for dispute resolution.
+
 Stripe for secure payment processing
+
 Check-in system for renters
+
 Wallet for a payout system (homeowners)
+
 User-friendly UI
+
 Support page for dispute resolution.
+
 Terms and Conditions / User Agreement Page to cover legalities
 
 # UI snapshots
@@ -30,7 +38,11 @@ Terms and Conditions / User Agreement Page to cover legalities
 # Technology Stack
 
 Framework 			Flutter
+
 Language			Dart 
+
 Database 			Cloud FireStore
+
 UI Design			Figma
+
 Project Management 	        Jira
