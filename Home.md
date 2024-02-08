@@ -12,11 +12,20 @@ OpenAsphalt simply digitizes and streamlines this process. In essence, OpenAspha
 
 # Unique Features
 
-To Be Done
+The deliverables of this project by end of the semester are:
+A fully functional MVP web application.
+Implementing google maps API for map view and address autocomplete as well as pinpoint markers for listings
+Support page for dispute resolution.
+Stripe for secure payment processing
+Check-in system for renters
+Wallet for a payout system (homeowners)
+User-friendly UI
+Support page for dispute resolution.
+Terms and Conditions / User Agreement Page to cover legalities
 
 # UI snapshots
+<img width="619" alt="Screenshot 2024-02-07 at 4 20 23 PM" src="https://github.com/Ulq15/OpenAsphalt/assets/112520652/b9ae4315-0619-4be5-802a-bcc96def7b38">
 
-To Be Done
 
 # Technology Stack
 
