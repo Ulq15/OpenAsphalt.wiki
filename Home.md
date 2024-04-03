@@ -32,14 +32,14 @@ Support page for dispute resolution.
 Terms and Conditions / User Agreement Page to cover legalities
 
 # UI snapshots
-<img width="619" alt="Screenshot 2024-02-07 at 4 20 23 PM" src="https://github.com/Ulq15/OpenAsphalt/assets/112520652/b9ae4315-0619-4be5-802a-bcc96def7b38">
+
 
 
 # Technology Stack
 
-Framework 			Flutter
+Framework 			Reacy
 
-Language			Dart 
+Language			JavaScript
 
 Database 			Cloud FireStore
 
