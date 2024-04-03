@@ -37,9 +37,9 @@ Terms and Conditions / User Agreement Page to cover legalities
 
 # Technology Stack
 
-Framework 			Reacy
+Framework 			ReactJS
 
-Language			JavaScript
+Language			JavaScript, Python
 
 Database 			Cloud FireStore
 
