@@ -71,7 +71,7 @@ Follow these simple steps to view OpenAsphalt on your device. To view and run th
   `--device {cuda|cpu}` is whether to run on the cuda gpu or cpu  
   `--image {image_file}` is the input to be predicted  
 
-Due to filesize limitations on github, we cannot upload the weights or the dataset to the repo.
+***Due to filesize limitations on github, we cannot upload the weights or the dataset to the repo.
 
 ### Special Comments
 
