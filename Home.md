@@ -53,6 +53,26 @@ Follow these simple steps to view OpenAsphalt on your device. To view and run th
 
 ### Steps To Run The Model
 
+1. Install Python
+2. Open the terminal inside the ALPR folder
+3. Create a virtual environment to install the required libraries.
+   1. Run `python -m venv env`
+4. Activate the virtual environment named `env` with `./env/Scripts/activate`
+5. Run `pip install -r requirements.txt`
+6. Now you can use `run.py` with the command line arguments
+
+  ```shell
+  python run.py --mode 'pred' --weight_file 'weights/weight.w' --dataset '.\\dataset\\' --device 'cuda' --image 'image.jpg'
+  ```
+
+  `--mode {train|valid|test|pred}`  is whether to run the model for training, validating, testing, or predicting
+  `--weight_file {path_to_weights}` is to load the weights
+  `--dataset {path_to_dataset}` is to load a dataset
+  `--device {cuda|cpu}` is whether to run on the cuda gpu or cpu
+  `--image {image_file}` is the input to be predicted
+
+Due to filesize limitations on github, we cannot upload the weights or the dataset to the repo.
+
 ### Special Comments
 
 The webapp is user-friendly and intuitive, designed to simplify your parking ex-
